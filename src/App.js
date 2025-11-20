@@ -15,6 +15,9 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Products from "./pages/Products";
 import Contact from "./pages/Contact";
+import ModernSlavery from "./pages/ModernSlavery";
+import CarbonReductionPlan from "./pages/CarbonReductionPlan";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -25,6 +28,7 @@ function App() {
 
   return (
     <Router>
+      <ScrollToTop />
       <div className="App">
         <nav className={`navbar ${isMenuOpen ? "menu-open" : ""}`}>
           <NavLink
@@ -66,6 +70,7 @@ function App() {
             >
               CONTACT
             </NavLink>
+            {/* Modern Slavery and Carbon Reduction Plan are available via footer links; not shown here */}
           </div>
         </nav>
 
@@ -75,6 +80,8 @@ function App() {
             <Route path="/about" element={<About />} />
             <Route path="/products" element={<Products />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/modern-slavery" element={<ModernSlavery />} />
+            <Route path="/carbon-reduction-plan" element={<CarbonReductionPlan />} />
           </Routes>
         </div>
 
