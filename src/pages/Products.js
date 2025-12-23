@@ -12,24 +12,53 @@ import proender5 from "../assets/images/proender/proender5.jpg";
 import proender1 from "../assets/images/proender/proender1.jpg";
 import proender2 from "../assets/images/proender/proender2.jpg";
 import proender3 from "../assets/images/proender/proender3.jpg";
-import freepass4 from "../assets/images/freepass/freepass4.jpg";
-import freepass1 from "../assets/images/freepass/freepass1.jpg";
-import freepass2 from "../assets/images/freepass/freepass2.jpg";
-import freepass3 from "../assets/images/freepass/freepass3.jpg";
 import perfiller1 from "../assets/images/perfiller/perfiller1.jpg";
 import perfiller2 from "../assets/images/perfiller/perfiller2.jpg";
 import perfiller3 from "../assets/images/perfiller/perfiller3.jpg";
 import perfiller4 from "../assets/images/perfiller/perfiller4.png";
+import angioClean1 from "../assets/images/angio_clean/angio_clean1.jpg";
+import angioCobra from "../assets/images/angio_clean/cobra.jpg";
+import angioHeadhunter from "../assets/images/angio_clean/headhunter.jpg";
+import angioSim from "../assets/images/angio_clean/sim.jpg";
+import angioVertebral from "../assets/images/angio_clean/vertebral.jpg";
+import mic1 from "../assets/images/microcatheters/mic1.jpg";
+import mic2 from "../assets/images/microcatheters/mic2.jpg";
+import mic3 from "../assets/images/microcatheters/mic3.jpg";
+import hydra1 from "../assets/images/hydra/hydra1.jpg";
+import neuroSoft1 from "../assets/images/neuro_soft/neuro_soft1.jpg";
+import neuroSoft2 from "../assets/images/neuro_soft/neuro_soft2.jpg";
+import neuroCathSupport1 from "../assets/images/neuro_cath_support/neuro_cath_support1.jpg";
+import neuroCathSupport2 from "../assets/images/neuro_cath_support/neuro_cath_support2.jpg";
+import neuroCathSupport3 from "../assets/images/neuro_cath_support/neuro_cath_support3.jpg";
+import neurocathPlus1 from "../assets/images/neurocath_plus/neurocath_plus1.jpg";
+import neurocathPlus2 from "../assets/images/neurocath_plus/neurocath_plus2.jpg";
+import neurosheathHero from "../assets/images/neurosheath/neurosheath1.jpg";
+import neurosheathStainless from "../assets/images/neurosheath/stainless_steel1.jpg";
+import neurosheathDilator from "../assets/images/neurosheath/dilator1.jpg";
+import neurosheathPt from "../assets/images/neurosheath/Pt1.jpg";
+import neurosheathY from "../assets/images/neurosheath/y1.jpg";
 import * as XLSX from "xlsx";
 import { saveAs } from "file-saver";
 import proenderPDF from "../assets/pdfs/proender.pdf";
 import perdenserPDF from "../assets/pdfs/perdenser.pdf";
-import freepassPDF from "../assets/pdfs/freepass.pdf";
 import perfillerPDF from "../assets/pdfs/perfiller.pdf";
 import proenderIFUPDF from "../assets/pdfs/proender_ifu.pdf";
 import perdenserIFUPDF from "../assets/pdfs/perdenser_ifu.pdf";
-import freepassIFUPDF from "../assets/pdfs/freepass_ifu.pdf";
 import perfillerIFUPDF from "../assets/pdfs/perfiller_ifu.pdf";
+import neurocathPlusPDF from "../assets/pdfs/neurocathplus_br.pdf";
+import neurocathSupportPDF from "../assets/pdfs/neurocathsupport_br.pdf";
+import microcathetersPDF from "../assets/pdfs/microcatheters_br.pdf";
+import neurosheathPDF from "../assets/pdfs/neurosheath_br.pdf";
+import neurosoftPDF from "../assets/pdfs/neurosoft_br.pdf";
+import hydraPDF from "../assets/pdfs/hydra_br.pdf";
+import angiocleanPDF from "../assets/pdfs/angioclean_br.pdf";
+import neurocathPlusIFUPDF from "../assets/pdfs/neurocathplus_ifu.pdf";
+import neurocathSupportIFUPDF from "../assets/pdfs/neurocathsupport_ifu.pdf";
+import microcathetersIFUPDF from "../assets/pdfs/microcatheters_ifu.pdf";
+import neurosoftIFUPDF from "../assets/pdfs/neurosoft_ifu.pdf";
+import angiocleanIFUPDF from "../assets/pdfs/angioclean_ifu.pdf";
+import hydraIFUPDF from "../assets/pdfs/hydra_ifu.pdf";
+import neurosheathIFUPDF from "../assets/pdfs/neurosheath_ifu.pdf";
 import { Link, useLocation } from "react-router-dom";
 
 function Products() {
@@ -38,6 +67,8 @@ function Products() {
   const [activeTab, setActiveTab] = useState("specifications");
   const [currentPage, setCurrentPage] = useState(1);
   const [coilType, setCoilType] = useState("3D");
+  const [microVariant, setMicroVariant] = useState("neurocath-17");
+  const [microActiveTab, setMicroActiveTab] = useState("specifications");
   const itemsPerPage = 20;
 
   useEffect(() => {
@@ -583,73 +614,6 @@ function Products() {
           description:
             "The release point adopts advanced polymer wire instant fuse technology to achieve second release. The shape of the freed tail is smooth and soft, and there is no additional chemical residue. The operation process is simple, safe, stable, and controllable!",
           image: perdenser6,
-        },
-      ],
-    },
-    freepass: {
-      title: "Freepass®",
-      subtitle: "Self-Expanding Nitinol Stent",
-      description: "Microcatheter",
-      specs: [
-        {
-          catalogNo: "TJMC10",
-          effectiveLength: "150",
-          catheterProximalOD: "2.2F/0.73mm",
-          catheterDistalOD: "1.8F/0.60mm",
-          flexibleTipLength: "50",
-          catheterTipOD: "0.015",
-          tipShape: "Straight, Steam Shapeable",
-          markers: "2 markers, 3cm",
-        },
-        {
-          catalogNo: "TJMC14",
-          effectiveLength: "150",
-          catheterProximalOD: "2.3F/0.76mm",
-          catheterDistalOD: "1.9F/0.63mm",
-          flexibleTipLength: "50",
-          catheterTipOD: "0.0165",
-          tipShape: "Straight, Steam Shapeable",
-          markers: "2 markers, 3cm",
-        },
-        {
-          catalogNo: "TJMC16",
-          effectiveLength: "150",
-          catheterProximalOD: "2.8F/0.93mm",
-          catheterDistalOD: "2.3F/0.76mm",
-          flexibleTipLength: "50",
-          catheterTipOD: "0.021",
-          tipShape: "Straight, Steam Shapeable",
-          markers: "2 markers, 3cm",
-        },
-        {
-          catalogNo: "TJMC18",
-          effectiveLength: "140",
-          catheterProximalOD: "2.8F/0.93mm",
-          catheterDistalOD: "2.5F/0.83mm",
-          flexibleTipLength: "30",
-          catheterTipOD: "0.027",
-          tipShape: "Straight, Steam Shapeable",
-          markers: "1 marker",
-        },
-      ],
-      features: [
-        {
-          title: "Good Head-End Shaping Ability",
-          description:
-            "The outer layer is covered with a reasonable thickness of thermoplastic resin which has good shape retention during the operation. The doctor can perform two or more times of shaping according to the actual situation.",
-          image: freepass1,
-        },
-        {
-          title: "Good and Reliable Support Effect",
-          description:
-            "The distal soft section is designed with a multi-level hardness gradient to provide the required supporting force at the neck of the aneurysm. It can stably maintain the shape of the tube and help overcome the kickback force during the release of the coil.",
-          image: freepass2,
-        },
-        {
-          title: "Flexible Three-Layer Composite Structure",
-          description:
-            "The pipe body is divided into a thermoplastic resin outer layer, a metal support layer, and a PTFE inner lining layer. It is soft and tough as a whole and has a high static pressure resistance of 600PSI (4127KPa).",
-          image: freepass3,
         },
       ],
     },
@@ -1313,7 +1277,431 @@ function Products() {
         },
       ],
     },
+    "angio-clean": {
+      title: "Angio - Clean",
+      subtitle: "Angiographic Cleaning System",
+      description:
+        "Angiographic Diagnostic Catheter",
+      image: angioClean1,
+      brochure: angiocleanPDF,
+      specs: [],
+      features: [
+        {
+          title: "Hydrophilic Tip & Smooth Navigation",
+          description:
+            "Durable hydrophilic coating combined with a low-profile atraumatic tip improves trackability and reduces vessel wall friction in tortuous anatomy.",
+          image: angioVertebral,
+          imageHeight: 420,
+         // imageContain: true,
+          compact: true,
+        },
+        {
+          title: "Anatomic Shapes For Targeting",
+          description:
+            "Preformed curves (Cobra, Simmons, Headhunter, J‑curves) provide rapid selective engagement of target vessels, reducing procedure time.",
+          image: angioCobra,
+          imageHeight: 420,
+          // imageContain: true,
+          compact: true,
+        },
+        {
+          title: "Radiopaque Markers & Easy Flush",
+          description:
+            "Integrated radiopaque markers for confident positioning and a flushable design that simplifies blood clearance and device maintenance intra-procedure.",
+          image: angioHeadhunter,
+          imageHeight: 420,
+         // imageContain: true,
+          compact: true,
+        },
+        {
+          title: "Universal Compatibility",
+          description:
+            "Low-profile shafts compatible with common guidewires and sheaths for seamless integration into routine angiographic workflows.",
+          image: angioSim,
+          imageHeight: 420,
+          //imageContain: true,
+          compact: true,
+        },
+      ],
+    },
+    hydra: {
+      title: "Hydra G.W",
+      subtitle: "Hydrophilic Catheter Family",
+      description:
+        "Hydra 0.035\" Hydrophilic G.W",
+      image: hydra1,
+      brochure: hydraPDF,
+      specs: [],
+      features: [],
+    },
+    "neuro-soft": {
+      title: "NeuroSoft G.W",
+      subtitle: "Soft Neurovascular Coils",
+      description:
+        "Neuro-Soft 0.014\" Hydrophilic G.W",
+      image: neuroSoft1,
+      brochure: neurosoftPDF,
+      specs: [
+        {
+          productName:
+            '0.014" GUIDE WIRE STRAIGHT STANDARD HYDROPHILIC COATED (35 cm distal coil)',
+          tipFeature: '0.014" DISTAL DIAMETER',
+          length: "200 cm",
+          reference: "GW-014H-200SSH35",
+        },
+        {
+          productName:
+            '0.014" GUIDE WIRE STRAIGHT STANDARD HYDROPHILIC COATED (35 cm distal coil)',
+          tipFeature: '0.014" DISTAL DIAMETER',
+          length: "300 cm",
+          reference: "GW-014H-300SSH35",
+        },
+        {
+          productName:
+            '0.014" GUIDE WIRE STRAIGHT SOFT HYDROPHILIC COATED (35 cm distal coil)',
+          tipFeature: '0.012"-0.014" TAPERED DISTAL',
+          length: "200 cm",
+          reference: "GW-014H-200SFH35",
+        },
+        {
+          productName:
+            '0.014" GUIDE WIRE STRAIGHT SOFT HYDROPHILIC COATED (35 cm distal coil)',
+          tipFeature: '0.012"-0.014" TAPERED DISTAL',
+          length: "300 cm",
+          reference: "GW-014H-300SFH35",
+        },
+      ],
+      features: [
+        {
+          title: "Neuro-Soft Hydrophilic Guidewire",
+          description:
+            "Hydrophilic coating on a 0.014\" platform delivers smooth tracking, balanced support, and tactile feedback for delicate neurovascular navigation.",
+          image: neuroSoft1,
+          fullWidth: true,
+        },
+        {
+          title: "Atraumatic, Shapeable Tip",
+          description:
+            "Shapeable distal tip with progressive softness supports precise steering through tortuous anatomy while minimizing vessel trauma.",
+          image: neuroSoft2,
+          imageSmall: true,
+          imageHorizontal: true,
+          centered: true,
+        },
+      ],
+    },
+    "neuro-cath-support": {
+      title: "NeuroCath Support",
+      subtitle: "Catheter Support Sizes",
+      description:
+        "Neurovascular Distal Access Catheter",
+      image: neuroCathSupport1,
+      brochure: neurocathSupportPDF,
+      specs: [],
+      features: [
+        {
+          title: "PERFECT ASPIRATION",
+          description:
+            "Optimized lumen and geometry enable efficient aspiration and reliable thrombus removal during procedures.",
+          image: neuroCathSupport1,
+          alignBottom: true,
+          imageCentered: true,
+        },
+        {
+          title: "PERFECT HYDROPHILIC COATING",
+          description:
+            "Durable hydrophilic coating reduces friction for smooth navigation and atraumatic vessel interaction.",
+          image: neuroCathSupport2,
+        },
+        {
+          title: "DISTAL 25 CM SUPER FLEXIBLE",
+          description:
+            "A 25 cm ultra-flexible distal segment conforms to tortuous anatomy while preserving proximal support.",
+          image: neuroCathSupport3,
+        },
+        {
+          title: "HYBRIT CATHETER DESIGN (BRAID + COIL)",
+          description:
+            "Hybrid braid + coil construction balances pushability and flexibility for controlled device delivery.",
+          fullWidth: true,
+        },
+      ],
+    },
+    microcatheter: {
+      title: "Microcatheters",
+      subtitle: "NeuroCath Platform",
+      description:
+        "Select the NeuroCath size to view its specifications. Variants include 17\", 21\", and 27\" configurations for tailored device delivery.",
+      image: mic1,
+      brochure: microcathetersPDF,
+      specs: [],
+      features: [],
+    },
+    neurosheath: {
+      title: "NeuroSheath",
+      subtitle: "Introducer Sheath System",
+      description:
+        "NeuroSheath Guiding Catheter Dilator Kit",
+      image: neuroCathSupport2,
+      brochure: neurosheathPDF,
+      specs: [
+        {
+          productName: "GUIDING CATHETER STRAIGHT TIP - 45 CM DILATOR KIT",
+          f5: "GC5F-STRKlT45",
+          f6: "GC6F-STRKIT45",
+          f7: "GC7F-STRKIT45",
+          f8: "GC8F-STRKlT45",
+        },
+        {
+          productName: "GUIDING CATHETER STRAIGHT TIP - 55 CM DILATOR",
+          f5: "GC5F-STRKlT55",
+          f6: "GC6F-STRKIT55",
+          f7: "GC7F-STRKIT55",
+          f8: "GC8F-STRKlT55",
+        },
+        {
+          productName: "GUIDING CATHETER STRAIGHT TIP - 65 CM DILATOR",
+          f5: "GC5F-STRKlT65",
+          f6: "GC6F-STRKIT65",
+          f7: "GC7F-STRKIT65",
+          f8: "GC8F-STRKlT65",
+        },
+        {
+          productName: "GUIDING CATHETER STRAIGHT TIP - 80 CM DILATOR KIT",
+          f5: "GC5F-STRKlT80",
+          f6: "GC6F-STRKIT80",
+          f7: "GC7F-STRKIT80",
+          f8: "GC8F-STRKlT80",
+        },
+        {
+          productName: "GUIDING CATHETER STRAIGHT TIP - 90 CM DILATOR",
+          f5: "GC5F-STRKlT90",
+          f6: "GC6F-STRKIT90",
+          f7: "GC7F-STRKIT90",
+          f8: "GC8F-STRKlT90",
+        },
+        {
+          productName: "GUIDING CATHETER STRAIGHT - 80 CM DILATOR KIT Y CONNEKTOR",
+          f5: "GC5F-STRKlT80SY",
+          f6: "GC6F-STRKIT80SY",
+          f7: "GC7F-STRKIT80SY",
+          f8: "GC8F-STRKlT80SY",
+        },
+        {
+          productName: "GUIDING CATHETER STRAIGHT - 90 CM DILATOR KIT Y CONNEKTOR",
+          f5: "GC5F-STRKlT90SY",
+          f6: "GC6F-STRKIT90SY",
+          f7: "GC7F-STRKIT90SY",
+          f8: "GC8F-STRKlT90SY",
+        },
+        {
+          productName: "GUIDING CATHETER MULTIPURPOSE TIP - 45 CM DILATOR KIT",
+          f5: "GC5F-MPKlT45",
+          f6: "GC6F-MPKlT45",
+          f7: "GC7F-MPKIT45",
+          f8: "GC8F-MPKlT45",
+        },
+        {
+          productName: "GUIDING CATHETER MULTIPURPOSE TIP - 55 CM DILATOR KIT",
+          f5: "GC5F-MPKlT55",
+          f6: "GC6F-MPKlT55",
+          f7: "GC7F-MPKIT55",
+          f8: "GC8F-MPKlT55",
+        },
+        {
+          productName: "GUIDING CATHETER MULTIPURPOSE TIP - 65 CM DILATOR KIT",
+          f5: "GC5F-MPKlT65",
+          f6: "GC6F-MPKlT65",
+          f7: "GC7F-MPKlT65",
+          f8: "GC8F-MPKlT65",
+        },
+        {
+          productName: "GUIDING CATHETER MULTIPURPOSE TIP - 90 CM DILATOR KIT",
+          f5: "GC5F-MPKlT90",
+          f6: "GC6F-MPKlT90",
+          f7: "GC7F-MPKlT90",
+          f8: "GC8F-MPKlT90",
+        },
+        {
+          productName: "GUIDING CATHETER MULTIPURPOSE TIP - 80 CM DILATOR Y CONNEKTOR",
+          f5: "GC5F-MPKlT80SY",
+          f6: "GC6F-MPKIT80SY",
+          f7: "GC7F-MPKIT80SY",
+          f8: "GC8F-MPKlT80SY",
+        },
+        {
+          productName: "GUIDING CATHETER MULTIPURPOSE TIP - 90 CM DILATOR KIT Y CONNEKTOR",
+          f5: "GC5F-MPKlT90SY",
+          f6: "GC6F-MPKIT90SY",
+          f7: "GC7F-MPKIT90SY",
+          f8: "GC8F-MPKlT90SY",
+        },
+      ],
+      features: [
+        {
+          title: "NeuroSheath",
+          description: "",
+          image: neurosheathHero,
+          fullWidth: true,
+          imageHeight: 300,
+          compact: true
+        },
+        {
+          title: "Stainless Steel Coil",
+          description:
+            "Stainless steel/SUS coil makes catheter body soft and flexible.",
+          image: neurosheathStainless,
+          imageSmall: true,
+        },
+        {
+          title: "Smooth Dilator Transition",
+          description:
+            "Smooth transition between Dilator and Sheath for consistent delivery.",
+          image: neurosheathDilator,
+          imageSmall: true,
+        },
+        {
+          title: "Pt/Ir Marker Radiopacity",
+          description:
+            "Pt/Ir marker provides good radiopacity for confident positioning.",
+          image: neurosheathPt,
+          imageSmall: true,
+        },
+        {
+          title: "Easy Valve Adapter",
+          description:
+            "Easy-to-attach valve adapter; quickly attaches with Y connector, removable and provides hemostasis.",
+          image: neurosheathY,
+          imageSmall: true,
+        },
+      ],
+    },
+    "neurocath-plus": {
+      title: "NeuroCath Plus",
+      subtitle: "Enhanced Catheter Family",
+      description:
+        "Aspiration Catheter Distal 30 cm Super Flexible Hybrit Catheter Design (BRAID + COIL)",
+      image: neurocathPlus1,
+      brochure: neurocathPlusPDF,
+      specs: [
+        { size: "5F", innerDiameter: '0.058\"', length: "125 CM", shape: "STRAIGHT" },
+        { size: "6F", innerDiameter: '0.071\"', length: "125 CM", shape: "STRAIGHT" },
+        { size: "8F", innerDiameter: '0.090\"', length: "125 CM", shape: "STRAIGHT" },
+      ],
+      features: [
+        {
+          title: "Hydrophilic Coating",
+          description:
+            "Durable hydrophilic coating for low friction and smooth navigation — improves trackability and reduces push force.",
+          image: neurocathPlus1,
+        },
+        {
+          title: "Optimized Aspiration",
+          description:
+            "Large lumen and smooth inner surface enable efficient aspiration and flushing during procedures, helping maintain clear visualization.",
+          image: neurocathPlus2,
+        },
+        {
+          title: "Track Through Tortuous Bends",
+          description:
+            "Track through tortuous distal bends without kinking, maintaining lumen integrity in challenging anatomy.",
+        },
+        {
+          title: "Hybrid Braid And Coil",
+          description:
+            "Hybrid braid and coil reinforcement provides superior push response for confident device delivery.",
+        },
+        {
+          title: "Braid Overlay Torque Control",
+          description:
+            "Braid overlay delivers excellent torque response to bypass difficult bifurcations with precision.",
+        },
+        {
+          title: "Flexible Distal Segment",
+          description:
+            "30 cm super-flexible distal section conforms to tortuous anatomy while preserving proximal support for device delivery.",
+          fullWidth: true,
+        },
+      ],
+    },
   };
+
+  // Explicit nav order: put `neurocath-plus` right after `perfiller`
+  const productOrder = [
+    "proender",
+    "perrdenser",
+    "perfiller",
+    "neurocath-plus",
+    "neuro-cath-support",
+    "microcatheter",
+    "neurosheath",
+    "neuro-soft",
+    "hydra",
+    "angio-clean",
+  ];
+
+  const microcatheterVariants = [
+    { key: "neurocath-17", label: "NeuroCath 17\"" },
+    { key: "neurocath-21", label: "NeuroCath 21\"" },
+    { key: "neurocath-27", label: "NeuroCath 27\"" },
+  ];
+
+  const microcatheterSpecs = {
+    "neurocath-17": [
+      {
+        itemNumber: "MC17F22F150",
+        outerDiameter: "2.2>1.7",
+        innerDiameter: "0.017",
+        workingLength: "150 cm",
+      },
+      {
+        itemNumber: "MC18F22F150",
+        outerDiameter: "2.2>1.8",
+        innerDiameter: "0.017",
+        workingLength: "150 cm",
+      },
+    ],
+    "neurocath-21": [
+      {
+        itemNumber: "MC21F27F150",
+        outerDiameter: "2.7>2.1",
+        innerDiameter: "0.021",
+        workingLength: "150 cm",
+      },
+      {
+        itemNumber: "MC21F27F150",
+        outerDiameter: "2.7>2.4",
+        innerDiameter: "0.021",
+        workingLength: "150 cm",
+      },
+    ],
+    "neurocath-27": [
+      {
+        itemNumber: "MC26F28F150",
+        outerDiameter: "2.8>2.6",
+        innerDiameter: "0.027",
+        workingLength: "150 cm",
+      },
+      {
+        itemNumber: "MC31F150",
+        outerDiameter: "3.1>2.6",
+        innerDiameter: "0.027",
+        workingLength: "150 cm",
+      },
+      {
+        itemNumber: "MC27F29F150",
+        outerDiameter: "2.9>2.7",
+        innerDiameter: "0.027",
+        workingLength: "150 cm",
+      },
+    ],
+  };
+
+  // Helper: convert feature titles to Title Case (First letter of each word uppercase)
+  const titleCase = (str = "") =>
+    String(str)
+      .toLowerCase()
+      .replace(/\b\w/g, (c) => c.toUpperCase());
 
   const handleDownload = () => {
     if (selectedProduct === "perrdenser") {
@@ -1369,44 +1757,6 @@ function Products() {
         type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       });
       saveAs(data, `${products[selectedProduct].title}_Specifications.xlsx`);
-    } else if (selectedProduct === "freepass") {
-      // Prepare table data for Freepass
-      const tableData = [
-        // Header row
-        [
-          "Catalogue No.",
-          "Effective Length (cm)",
-          "Catheter Proximal O.D.",
-          "Catheter Distal O.D.",
-          "Flexible Tip Length (cm)",
-          "Catheter Tip O.D.",
-          "Tip Shape",
-          "Markers",
-        ],
-        // Product data
-        ...products[selectedProduct].specs.map((spec) => [
-          spec.catalogNo,
-          spec.effectiveLength,
-          spec.catheterProximalOD,
-          spec.catheterDistalOD,
-          spec.flexibleTipLength,
-          spec.catheterTipOD,
-          spec.tipShape,
-          spec.markers,
-        ]),
-      ];
-
-      // Create Excel workbook
-      const ws = XLSX.utils.aoa_to_sheet(tableData);
-      const wb = XLSX.utils.book_new();
-      XLSX.utils.book_append_sheet(wb, ws, "Specifications");
-
-      // Download Excel file
-      const excelBuffer = XLSX.write(wb, { bookType: "xlsx", type: "array" });
-      const data = new Blob([excelBuffer], {
-        type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      });
-      saveAs(data, `${products[selectedProduct].title}_Specifications.xlsx`);
     } else {
       // Existing download function for Proender
       const tableData = [
@@ -1455,14 +1805,37 @@ function Products() {
       case "perrdenser":
         pdfUrl = type === "brochure" ? perdenserPDF : perdenserIFUPDF;
         break;
-      case "freepass":
-        pdfUrl = type === "brochure" ? freepassPDF : freepassIFUPDF;
-        break;
       case "perfiller":
         pdfUrl = type === "brochure" ? perfillerPDF : perfillerIFUPDF;
         break;
+      case "neurocath-plus":
+        pdfUrl = type === "brochure" ? neurocathPlusPDF : neurocathPlusIFUPDF;
+        break;
+      case "neuro-cath-support":
+        pdfUrl = type === "brochure" ? neurocathSupportPDF : neurocathSupportIFUPDF;
+        break;
+      case "microcatheter":
+        pdfUrl = type === "brochure" ? microcathetersPDF : microcathetersIFUPDF;
+        break;
+      case "neurosheath":
+        pdfUrl = type === "brochure" ? neurosheathPDF : neurosheathIFUPDF;
+        break;
+      case "neuro-soft":
+        pdfUrl = type === "brochure" ? neurosoftPDF : neurosoftIFUPDF;
+        break;
+      case "hydra":
+        pdfUrl = type === "brochure" ? hydraPDF : hydraIFUPDF;
+        break;
+      case "angio-clean":
+        pdfUrl = type === "brochure" ? angiocleanPDF : angiocleanIFUPDF;
+        break;
       default:
         return;
+    }
+
+    // Check if PDF exists
+    if (!pdfUrl) {
+      return;
     }
 
     // Download PDF
@@ -1509,42 +1882,169 @@ function Products() {
 
       <section className="product-content">
         <div className="products-nav">
-          {Object.keys(products).map((productKey) => (
-            <button
-              key={productKey}
-              className={`product-nav-button ${
-                selectedProduct === productKey ? "active" : ""
-              }`}
-              onClick={() => setSelectedProduct(productKey)}
-            >
-              {products[productKey].title}
-            </button>
-          ))}
+          {productOrder
+            .filter((k) => products[k])
+            .map((productKey) => (
+              <button
+                key={productKey}
+                className={`product-nav-button ${
+                  selectedProduct === productKey ? "active" : ""
+                }`}
+                onClick={() => setSelectedProduct(productKey)}
+              >
+                {products[productKey].title}
+              </button>
+            ))}
         </div>
 
         <div className="product-description">
           <p>{products[selectedProduct].description}</p>
         </div>
 
-        <div className="product-tabs">
-          <button
-            className={`tab-button ${
-              activeTab === "specifications" ? "active" : ""
-            }`}
-            onClick={() => setActiveTab("specifications")}
-          >
-            Product Specifications
-          </button>
-          <button
-            className={`tab-button ${activeTab === "features" ? "active" : ""}`}
-            onClick={() => setActiveTab("features")}
-          >
-            Features
-          </button>
-        </div>
+        {selectedProduct !== "microcatheter" && (
+          <div className="product-tabs">
+            <button
+              className={`tab-button ${
+                activeTab === "specifications" ? "active" : ""
+              }`}
+              onClick={() => setActiveTab("specifications")}
+            >
+              Product Specifications
+            </button>
+            <button
+              className={`tab-button ${activeTab === "features" ? "active" : ""}`}
+              onClick={() => setActiveTab("features")}
+            >
+              Features
+            </button>
+          </div>
+        )}
 
         <div className="tab-content">
-          {activeTab === "specifications" && (
+          {selectedProduct === "microcatheter" ? (
+            <motion.div
+              key={selectedProduct + "-micro"}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.3 }}
+              className="specifications-table"
+            >
+              <div className="coil-type-selector" style={{ marginBottom: "0.75rem" }}>
+                {microcatheterVariants.map((variant) => (
+                  <button
+                    key={variant.key}
+                    className={`coil-type-button ${microVariant === variant.key ? "active" : ""}`}
+                    onClick={() => setMicroVariant(variant.key)}
+                  >
+                    {variant.label}
+                  </button>
+                ))}
+              </div>
+
+              <div className="product-tabs" style={{ marginTop: "0.25rem" }}>
+                <button
+                  className={`tab-button ${microActiveTab === "specifications" ? "active" : ""}`}
+                  onClick={() => setMicroActiveTab("specifications")}
+                >
+                  Product Specifications
+                </button>
+                <button
+                  className={`tab-button ${microActiveTab === "features" ? "active" : ""}`}
+                  onClick={() => setMicroActiveTab("features")}
+                >
+                  Features
+                </button>
+              </div>
+
+              {microActiveTab === "specifications" ? (
+                <>
+                  <div className="table-header">
+                    <motion.button
+                      className="download-button"
+                      onClick={() => handleDownloadPDF("brochure")}
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.95 }}
+                    >
+                      Download Brochure
+                    </motion.button>
+                    <motion.button
+                      className="download-button"
+                      onClick={() => handleDownloadPDF("ifu")}
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.95 }}
+                    >
+                      Download IFU
+                    </motion.button>
+                  </div>
+                  {microcatheterSpecs[microVariant] && microcatheterSpecs[microVariant].length > 0 ? (
+                    <table>
+                      <thead>
+                        <tr>
+                          <th>Item Number</th>
+                          <th>Outer Diameter (O.D.)</th>
+                          <th>Inner Diameter (I.N.)</th>
+                          <th>Working Length</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {microcatheterSpecs[microVariant].map((row, idx) => (
+                          <tr key={idx}>
+                            <td>{row.itemNumber}</td>
+                            <td>{row.outerDiameter}</td>
+                            <td>{row.innerDiameter}</td>
+                            <td>{row.workingLength}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  ) : (
+                    <div style={{ padding: "1rem", color: "#666" }}>
+                      Specifications for {microcatheterVariants.find((v) => v.key === microVariant)?.label || "this variant"} will be added soon.
+                    </div>
+                  )}
+                </>
+              ) : (
+                <div className="features-grid centered">
+                  {microVariant === "neurocath-17" && (
+                    <div className="feature-card">
+                      <div className="feature-image contain tall">
+                        <img src={mic1} alt="NeuroCath 17" />
+                      </div>
+                      <h3>NeuroCath 17" Features</h3>
+                      <p>
+                        NeuroCath 17" catheter is engineered to establish a steady tip foundation, making it ideal for coil deployment. Its structural design combines a rigid proximal shaft with a highly flexible distal shaft, ensuring excellent navigability through tortuous anatomy and facilitating seamless coil delivery.
+                      </p>
+                    </div>
+                  )}
+                  {microVariant === "neurocath-21" && (
+                    <div className="feature-card">
+                      <div className="feature-image contain tall">
+                        <img src={mic2} alt="NeuroCath 21" />
+                      </div>
+                      <h3>NeuroCath 21" Features</h3>
+                      <p>
+                        NeuroCath 21" microcatheter features an extended 150 cm length to enhance procedural access. This design facilitates triaxial configurations utilizing a distal access catheter and ensures effective navigation through tortuous vascular anatomy.
+                      </p>
+                    </div>
+                  )}
+                  {microVariant === "neurocath-27" && (
+                    <div className="feature-card">
+                      <div className="feature-image contain tall">
+                        <img src={mic3} alt="NeuroCath 27" />
+                      </div>
+                      <h3>NeuroCath 27" Features</h3>
+                      <p>
+                        The internal structure of the catheter is engineered to prevent flattening, creating a durable pathway that allows advanced devices to glide with minimal friction.
+                      </p>
+                      <p>
+                        Additionally, the rounded distal tip improves tracking over the wire and assists in recapturing devices. The NeuroCath 27"’s optimized distal shaft offers a perfect balance, being flexible enough for navigation yet stable when needed.
+                      </p>
+                    </div>
+                  )}
+                </div>
+              )}
+            </motion.div>
+          ) : activeTab === "specifications" && (
             <motion.div
               key={selectedProduct + "-specs"}
               initial={{ opacity: 0 }}
@@ -1757,46 +2257,301 @@ function Products() {
                     </table>
                   </div>
                 </>
-              ) : (
-                // Freepass için mevcut tablo yapısı
+              ) : selectedProduct === "neurocath-plus" ? (
                 <>
                   <table>
                     <thead>
                       <tr>
-                        <th>Catalogue No.</th>
-                        <th>Effective Length (cm)</th>
-                        <th>Catheter Proximal O.D.</th>
-                        <th>Catheter Distal O.D.</th>
-                        <th>Flexible Tip Length (cm)</th>
-                        <th>Catheter Tip O.D.</th>
-                        <th>Tip Shape</th>
-                        <th>Markers</th>
+                        <th>Outer Diameter</th>
+                        <th>Inner Diameter</th>
+                        <th>Length</th>
+                        <th>Type</th>
                       </tr>
                     </thead>
                     <tbody>
                       {products[selectedProduct].specs.map((spec, index) => (
                         <motion.tr
-                          key={spec.catalogNo}
+                          key={spec.size}
                           initial={{ opacity: 0, y: 20 }}
                           animate={{ opacity: 1, y: 0 }}
-                          transition={{ delay: index * 0.1 }}
+                          transition={{ delay: index * 0.08 }}
                         >
-                          <td>{spec.catalogNo}</td>
-                          <td>{spec.effectiveLength}</td>
-                          <td>{spec.catheterProximalOD}</td>
-                          <td>{spec.catheterDistalOD}</td>
-                          <td>{spec.flexibleTipLength}</td>
-                          <td>{spec.catheterTipOD}</td>
-                          <td>{spec.tipShape}</td>
-                          <td>{spec.markers}</td>
+                          <td>{spec.size}</td>
+                          <td>{spec.innerDiameter}</td>
+                          <td>{spec.length}</td>
+                          <td>{spec.shape}</td>
                         </motion.tr>
                       ))}
                     </tbody>
                   </table>
                 </>
-              )}
+              ) : selectedProduct === "neuro-cath-support" ? (
+                <>
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>PRODUCT NAME</th>
+                        <th>Outer Diameter (O.D.)</th>
+                        <th>Inner Diameter (I.D.)</th>
+                        <th>Length</th>
+                        <th>Reference</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Distal Access Catheter</td>
+                        <td>5F</td>
+                        <td>0.058"</td>
+                        <td>115 cm</td>
+                        <td>MCSUP5F115</td>
+                      </tr>
+                      <tr>
+                        <td>Distal Access Catheter Multipurpose 25</td>
+                        <td>5F</td>
+                        <td>0.058"</td>
+                        <td>115 cm</td>
+                        <td>MCSUP5F115MP</td>
+                      </tr>
+                      <tr>
+                        <td>Distal Access Catheter</td>
+                        <td>6F</td>
+                        <td>0.071"</td>
+                        <td>115 cm</td>
+                        <td>MCSUP6F115</td>
+                      </tr>
+                      <tr>
+                        <td>Distal Access Catheter Multipurpose 25</td>
+                        <td>6F</td>
+                        <td>0.071"</td>
+                        <td>115 cm</td>
+                        <td>MCSUP6F115MP</td>
+                      </tr>
+                      <tr>
+                        <td>Distal Access Catheter</td>
+                        <td>5F</td>
+                        <td>0.058"</td>
+                        <td>125 cm</td>
+                        <td>MCSUP5F125</td>
+                      </tr>
+                      <tr>
+                        <td>Distal Access Catheter Multipurpose 25</td>
+                        <td>5F</td>
+                        <td>0.058"</td>
+                        <td>125 cm</td>
+                        <td>MCSUP5F125MP</td>
+                      </tr>
+                      <tr>
+                        <td>Distal Access Catheter</td>
+                        <td>6F</td>
+                        <td>0.071"</td>
+                        <td>125 cm</td>
+                        <td>MCSUP6F125</td>
+                      </tr>
+                      <tr>
+                        <td>Distal Access Catheter Multipurpose 25</td>
+                        <td>6F</td>
+                        <td>0.071"</td>
+                        <td>125 cm</td>
+                        <td>MCSUP6F125MP</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </>
+              ) : selectedProduct === "microcatheter" ? (
+                <>
+                  <div className="coil-type-selector">
+                    {microcatheterVariants.map((variant) => (
+                      <button
+                        key={variant.key}
+                        className={`coil-type-button ${
+                          microVariant === variant.key ? "active" : ""
+                        }`}
+                        onClick={() => setMicroVariant(variant.key)}
+                      >
+                        {variant.label}
+                      </button>
+                    ))}
+                  </div>
+
+                  {microcatheterSpecs[microVariant] &&
+                  microcatheterSpecs[microVariant].length > 0 ? (
+                    <table>
+                      <thead>
+                        <tr>
+                          <th>Item Number</th>
+                          <th>Outer Diameter (O.D.)</th>
+                          <th>Inner Diameter (I.D.)</th>
+                          <th>Working Length</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {microcatheterSpecs[microVariant].map((row, idx) => (
+                          <tr key={idx}>
+                            <td>{row.itemNumber}</td>
+                            <td>{row.outerDiameter}</td>
+                            <td>{row.innerDiameter}</td>
+                            <td>{row.workingLength}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  ) : (
+                    <div style={{ padding: "1rem", color: "#666" }}>
+                      Specifications for {microcatheterVariants.find((v) => v.key === microVariant)?.label || "this variant"} will be added soon.
+                    </div>
+                  )}
+                </>
+              ) : selectedProduct === "neurosheath" ? (
+                <>
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Product Name</th>
+                        <th>5F (0.76" I.D. , .095" O.D.)</th>
+                        <th>6F(.087" I.D., .108" O.D.)</th>
+                        <th>7F (.101" I.D., .122" O.D.)</th>
+                        <th>8F(.115" I.D., .134" O.D.)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {products[selectedProduct].specs && products[selectedProduct].specs.length > 0 ? (
+                        products[selectedProduct].specs.map((row, idx) => (
+                          <tr key={idx}>
+                            <td>{row.productName}</td>
+                            <td>{row.f5}</td>
+                            <td>{row.f6}</td>
+                            <td>{row.f7}</td>
+                            <td>{row.f8}</td>
+                          </tr>
+                        ))
+                      ) : (
+                        <tr>
+                          <td colSpan="5" style={{ textAlign: 'center', color: '#666' }}>
+                            Specifications will be added soon.
+                          </td>
+                        </tr>
+                      )}
+                    </tbody>
+                  </table>
+                </>
+              ) : selectedProduct === "neuro-soft" ? (
+                <>
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Product Name</th>
+                        <th>Tip Feature</th>
+                        <th>Length</th>
+                        <th>Reference</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {products[selectedProduct].specs.map((row, idx) => (
+                        <tr key={idx}>
+                          <td>{row.productName}</td>
+                          <td>{row.tipFeature}</td>
+                          <td>{row.length}</td>
+                          <td>{row.reference}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </>
+              ) : selectedProduct === "angio-clean" ? (
+                <>
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Product Name</th>
+                        <th>4F (I.D. 1.05 / O.D. 1.40)</th>
+                        <th>5F (I.D. 1.14 / O.D. 1.68)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>VERTEBRAL 100 CM HYDROPHILIC</td><td>DC4F-VER100</td><td>DC5F-VER100</td></tr>
+                      <tr><td>VERTEBRAL 125 CM HYDROPHILIC</td><td>DC4F-VER125</td><td>DC5F-VER125</td></tr>
+                      <tr><td>RENAL DOUBLE CURVE 65 CM HYDROPHILIC</td><td>DC4F-RDC065</td><td>DC5F-RDC065</td></tr>
+                      <tr><td>RENAL DOUBLE CURVE 100 CM HYDROPHILIC</td><td>DC4F-RDC100</td><td>DC5F-RDC100</td></tr>
+                      <tr><td>COBRA 1 65 CM HYDROPHILIC</td><td>DC4F-COB1065</td><td>DC5F-COB1065</td></tr>
+                      <tr><td>COBRA 1 100 CM HYDROPHILIC</td><td>DC4F-COB1100</td><td>DC5F-COB1100</td></tr>
+                      <tr><td>COBRA 2 65 CM HYDROPHILIC</td><td>DC4F-COB2065</td><td>DC5F-COB2065</td></tr>
+                      <tr><td>COBRA 2 100 CM HYDROPHILIC</td><td>DC4F-COB2100</td><td>DC5F-COB2100</td></tr>
+                      <tr><td>COBRA 3 65 CM HYDROPHILIC</td><td>DC4F-COB3065</td><td>DC5F-COB3065</td></tr>
+                      <tr><td>COBRA 3 100 CM HYDROPHILIC</td><td>DC4F-COB3100</td><td>DC5F-COB3100</td></tr>
+                      <tr><td>SHEPHERD 1 65 CM HYDROPHILIC</td><td>DC4F-SHP065</td><td>DC5F-SHP065</td></tr>
+                      <tr><td>SHEPHERD 2 65 CM HYDROPHILIC</td><td>DC4F-SHP2065</td><td>DC5F-SHP2065</td></tr>
+                      <tr><td>SIMMONS 1 80 CM HYDROPHILIC</td><td>DC4F-SIM180</td><td>DC5F-SIM180</td></tr>
+                      <tr><td>SIMMONS 1 100 CM HYDROPHILIC</td><td>DC4F-SIM1100</td><td>DC5F-SIM1100</td></tr>
+                      <tr><td>SIMMONS 1 125 CM HYDROPHILIC</td><td>DC4F-SIM1125</td><td>DC5F-SIM1125</td></tr>
+                      <tr><td>SIMMONS 2 80 CM HYDROPHILIC</td><td>DC4F-SIM280</td><td>DC5F-SIM280</td></tr>
+                      <tr><td>SIMMONS 2 100 CM HYDROPHILIC</td><td>DC4F-SIM2100</td><td>DC5F-SIM2100</td></tr>
+                      <tr><td>SIMMONS 2 125 CM HYDROPHILIC</td><td>DC4F-SIM2125</td><td>DC5F-SIM2125</td></tr>
+                      <tr><td>SIMMONS 3 100 CM HYDROPHILIC</td><td>DC4F-SIM3100</td><td>DC5F-SIM3100</td></tr>
+                      <tr><td>SIMMONS 3 125 CM HYDROPHILIC</td><td>DC4F-SIM3125</td><td>DC5F-SIM3125</td></tr>
+                      <tr><td>HEADHUNTER 1 100 CM HYDROPHILIC</td><td>DC4F-HH1100</td><td>DC5F-HH1100</td></tr>
+                      <tr><td>HEADHUNTER 1 125 CM HYDROPHILIC</td><td>DC4F-HH1125</td><td>DC5F-HH1125</td></tr>
+                      <tr><td>HEADHUNTER 3 100 CM HYDROPHILIC</td><td>DC4F-HH3100</td><td>DC5F-HH3100</td></tr>
+                      <tr><td>HEADHUNTER 3 125 CM HYDROPHILIC</td><td>DC4F-HH3125</td><td>DC5F-HH3125</td></tr>
+                      <tr><td>MANI - 100 CM HYDROPHILIC</td><td>DC4F-MANI100</td><td>DC5F-MANI100</td></tr>
+                      <tr><td>BERENSTEIN 45 CM / 65 CM HYDROPHILIC</td><td>DC4F-BRN045</td><td>DC5F-BRN065</td></tr>
+                      <tr><td>STRAIGHT 100 CM HYDROPHILIC</td><td>DC4F-STR100</td><td>DC5F-STR100</td></tr>
+                      <tr><td>STRAIGHT 125 CM HYDROPHILIC</td><td>DC4F-STR125</td><td>DC5F-STR125</td></tr>
+                      <tr><td>MULTI PURPOSE C (MP C) 100 CM HYDROPHILIC</td><td>DC4F-MPC100</td><td>DC5F-MPC100</td></tr>
+                      <tr><td>MULTI-PURPOSE D (MP D) 100 CM HYDROPHILIC</td><td>DC4F-MPD100</td><td>DC5F-MPD100</td></tr>
+                      <tr><td>J CURVE 1 65 CM HYDROPHILIC</td><td>DC4F-JK165</td><td>DC5F-JK165</td></tr>
+                      <tr><td>J CURVE 2 65 CM HYDROPHILIC</td><td>DC4F-JK265</td><td>DC5F-JK265</td></tr>
+                      <tr><td>BENTSON 1 - 100 CM HYDROPHILIC</td><td>DC4F-BNT100</td><td>DC5F-BNT100</td></tr>
+                      <tr><td>BENTSON 2 - 100 CM HYDROPHILIC</td><td>DC4F-BNT2100</td><td>DC5F-BNT2100</td></tr>
+                      <tr><td>BENTSON 3 - 100 CM HYDROPHILIC</td><td>DC4F-BNT3100</td><td>DC5F-BNT3100</td></tr>
+                      <tr><td>NEWTON HN3 - 100 CM HYDROPHILIC</td><td>DC4F-NEW3100</td><td>DC5F-NEW3100</td></tr>
+                      <tr><td>NEWTON HN4 - 100 CM HYDROPHILIC</td><td>DC4F-NEW4100</td><td>DC5F-NEW4100</td></tr>
+                    </tbody>
+                  </table>
+                </>
+              ) : selectedProduct === "hydra" ? (
+                <>
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>PRODUCT</th>
+                        <th>FEATURE</th>
+                        <th>REFERENCE 180 cm</th>
+                        <th>REFERENCE 260 cm</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>0.035" HYDROPHILIC NITINOL GUIDE WIRE Ø 0.035" / 0.89 MM</td>
+                        <td>STRAIGHT STANDARD</td>
+                        <td>GW-035HN-180S</td>
+                        <td>GW-035HN-260S</td>
+                      </tr>
+                      <tr>
+                        <td>0.035" HYDROPHILIC NITINOL GUIDE WIRE Ø 0.035" / 0.89 MM</td>
+                        <td>STRAIGHT STIFF</td>
+                        <td>GW-035HN-180SST</td>
+                        <td>GW-035HN-260SST</td>
+                      </tr>
+                      <tr>
+                        <td>0.035" HYDROPHILIC NITINOL GUIDE WIRE Ø 0.035" / 0.89 MM</td>
+                        <td>ANGLED STANDARD</td>
+                        <td>GW-035HN-180A</td>
+                        <td>GW-035HN-260A</td>
+                      </tr>
+                      <tr>
+                        <td>0.035" HYDROPHILIC NITINOL GUIDE WIRE Ø 0.035" / 0.89 MM</td>
+                        <td>ANGLED STIFF</td>
+                        <td>GW-035HN-180AST</td>
+                        <td>GW-035HN-260AST</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </>
+              ) : null }
+
+              
             </motion.div>
-          )}
+          )} 
 
           {activeTab === "features" && (
             <motion.div
@@ -1816,6 +2571,29 @@ function Products() {
                   <img src={proender5} alt="Proender Features" />
                 </motion.div>
               )}
+              {selectedProduct === "neuro-cath-support" && (
+                <motion.div
+                  className="features-cover support-cover"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.5 }}
+                >
+                  <img
+                    src={neuroCathSupport3}
+                    alt="Neuro-Cath Support Features"
+                  />
+                </motion.div>
+              )}
+              {selectedProduct === "neurocath-plus" && (
+                <motion.div
+                  className="features-cover support-cover neurocath-cover"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.5 }}
+                >
+                  <img src={neurocathPlus2} alt="Neurocath Plus Features" />
+                </motion.div>
+              )}
               {selectedProduct === "perrdenser" && (
                 <motion.div
                   className="features-cover"
@@ -1824,16 +2602,6 @@ function Products() {
                   transition={{ duration: 0.5 }}
                 >
                   <img src={perdenser7} alt="Perdenser Features" />
-                </motion.div>
-              )}
-              {selectedProduct === "freepass" && (
-                <motion.div
-                  className="features-cover"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5 }}
-                >
-                  <img src={freepass4} alt="Freepass Features" />
                 </motion.div>
               )}
               {selectedProduct === "perfiller" && (
@@ -1846,27 +2614,162 @@ function Products() {
                   <img src={perfiller4} alt="Perfiller Features" />
                 </motion.div>
               )}
-              <div className="features-grid">
-                {products[selectedProduct].features.map((feature, index) => (
-                  <motion.div
-                    key={index}
-                    className="feature-card"
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: index * 0.1 }}
-                  >
-                    {feature.image &&
-                      feature.image !== perdenser7 &&
-                      feature.image !== perfiller4 && (
-                        <div className="feature-image">
-                          <img src={feature.image} alt={feature.title} />
-                        </div>
-                      )}
-                    <h3>{feature.title}</h3>
-                    <p>{feature.description}</p>
-                  </motion.div>
-                ))}
-              </div>
+              {/* neurocath-plus banner removed per request; Hydrophilic card will show the image horizontally */}
+              {selectedProduct === "neurocath-plus" ? (
+                <>
+                  {/* Row with non-fullwidth feature cards (Hydrophilic & Optimized Aspiration) centered */}
+                  <div className="neuro-features-row">
+                    {products[selectedProduct].features
+                      .filter((f) => !f.fullWidth)
+                      .map((feature, idx) => (
+                        <motion.div
+                          key={idx}
+                          className={`feature-card neuro-small-card`}
+                          initial={{ opacity: 0, y: 20 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          transition={{ delay: idx * 0.1 }}
+                        >
+                          {feature.image && (
+                            <div className={"feature-image " + (feature.image === neurocathPlus1 ? 'horizontal' : '')}>
+                              <img src={feature.image} alt={feature.title} />
+                            </div>
+                          )}
+                          <h3>{titleCase(feature.title)}</h3>
+                          <p>{feature.description}</p>
+                          
+                        </motion.div>
+                      ))}
+                  </div>
+
+                  {/* Render full-width feature cards (Flexible Distal Segment) below */}
+                    {products[selectedProduct].features
+                    .filter((f) => f.fullWidth)
+                    .map((feature, idx) => (
+                      <motion.div
+                        key={`full-${idx}`}
+                        className="feature-card"
+                        style={{ gridColumn: '1 / -1', marginTop: '1rem' }}
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: idx * 0.1 }}
+                      >
+                        {feature.image && (
+                          <div className={`feature-image full ${feature.imageContain ? 'contain' : ''}`}>
+                            <img src={feature.image} alt={feature.title} />
+                          </div>
+                        )}
+                        <h3>{feature.title}</h3>
+                        <p>{feature.description}</p>
+                        
+                      </motion.div>
+                    ))}
+                </>
+              ) : selectedProduct === "neurosheath" ? (
+                <>
+                  {/* Render full-width hero first */}
+                  {products[selectedProduct].features
+                    .filter((f) => f.fullWidth)
+                    .map((feature, idx) => (
+                      <motion.div
+                        key={`ns-full-${idx}`}
+                        className="feature-card"
+                        style={{ gridColumn: '1 / -1', marginTop: '1rem' }}
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: idx * 0.1 }}
+                      >
+                        {feature.image && (
+                          <div className={`feature-image full ${feature.imageContain ? 'contain' : ''}`}>
+                            <img src={feature.image} alt={feature.title} />
+                          </div>
+                        )}
+                        <h3>{feature.title}</h3>
+                        {feature.description && <p>{feature.description}</p>}
+                        
+                      </motion.div>
+                    ))}
+
+                  {/* Two rows of two cards each */}
+                  {(() => {
+                    const cards = products[selectedProduct].features.filter((f) => !f.fullWidth).slice(0, 4);
+                    const rows = [cards.slice(0, 2), cards.slice(2, 4)];
+                    return rows.map((row, rIdx) => (
+                      <div key={`ns-row-${rIdx}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1rem', marginTop: rIdx === 0 ? '1rem' : '0.5rem' }}>
+                        {row.map((feature, index) => (
+                          <motion.div
+                            key={`ns-card-${rIdx}-${index}`}
+                            className="feature-card neurosheath-small-card"
+                            initial={{ opacity: 0, y: 20 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ delay: index * 0.1 }}
+                          >
+                            {feature.image && (
+                              <div className={`feature-image ${feature.imageSmall ? 'small' : (feature.imageMedium ? 'medium' : '')}`}>
+                                <img src={feature.image} alt={feature.title} />
+                              </div>
+                            )}
+                            <h3>{titleCase(feature.title)}</h3>
+                            <p>{feature.description}</p>
+                            
+                          </motion.div>
+                        ))}
+                      </div>
+                    ));
+                  })()}
+                </>
+              ) : (
+                <div className={`features-grid ${selectedProduct === 'angio-clean' ? 'angio-clean-features' : ''}`}>
+                  {products[selectedProduct].features.map((feature, index) => {
+                    const cardStyle = {
+                      ...(feature.fullWidth ? { gridColumn: '1 / -1', textAlign: 'center' } : {}),
+                      ...(feature.centered
+                        ? {
+                            gridColumn: '1 / -1',
+                            justifySelf: 'center',
+                            maxWidth: '520px',
+                            width: '100%',
+                            margin: '0 auto',
+                          }
+                        : {}),
+                    };
+
+                    return (
+                      <motion.div
+                        key={index}
+                        className={`feature-card ${feature.compact ? 'compact' : ''} ${feature.alignBottom ? 'align-bottom' : ''}`}
+                        style={Object.keys(cardStyle).length ? cardStyle : undefined}
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: index * 0.1 }}
+                      >
+                        {feature.image &&
+                          feature.image !== perdenser7 &&
+                          feature.image !== perfiller4 && (
+                            <div
+                              className={`feature-image ${
+                                feature.fullWidth
+                                  ? 'full'
+                                  : feature.imageHorizontal
+                                  ? 'horizontal'
+                                  : feature.imageSmall
+                                  ? 'small'
+                                  : feature.imageMedium
+                                  ? 'medium'
+                                  : ''
+                              } ${feature.imageContain ? 'contain' : ''} ${feature.imageCentered ? 'centered' : ''}`}
+                              style={feature.imageHeight ? { height: `${feature.imageHeight}px`, maxHeight: `${feature.imageHeight}px` } : undefined}
+                            >
+                              <img src={feature.image} alt={feature.title} />
+                            </div>
+                          )}
+                        <h3>{titleCase(feature.title)}</h3>
+                        <p>{feature.description}</p>
+                        
+                      </motion.div>
+                    );
+                  })}
+                </div>
+              )}
             </motion.div>
           )}
         </div>

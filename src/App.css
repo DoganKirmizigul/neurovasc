@@ -126,12 +126,60 @@
   text-align: center;
 }
 
+/* Align specific feature card content to bottom within equal-height grid rows */
+.feature-card.align-bottom {
+  justify-content: flex-end;
+}
+
+/* Actions at the bottom-right of each feature card */
+.feature-actions {
+  margin-top: auto;
+  width: 100%;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+
+.download-button.small {
+  padding: 0.55rem 1.05rem;
+  font-size: 0.9rem;
+}
+
 .feature-image {
   width: 100%;
-  height: 200px;
+  height: 260px;
   margin: 1.5rem 0;
   border-radius: 8px;
   overflow: hidden;
+}
+
+.feature-image.contain {
+  max-height: 280px;
+  margin: 1rem 0;
+}
+.feature-image.contain img {
+  object-fit: contain;
+}
+
+/* Taller variant for selected feature images */
+.feature-image.tall {
+  height: 300px;
+  max-height: 420px;
+}
+.feature-image.contain.tall {
+  max-height: 420px;
+}
+
+.feature-image.full {
+  height: 380px;
+}
+
+.feature-image.full.contain {
+  height: 480px;
+  background: #fff;
+}
+.feature-image.full.contain img {
+  object-fit: contain;
 }
 
 .feature-image img {
@@ -141,8 +189,40 @@
   transition: transform 0.3s ease;
 }
 
+/* Center a specific feature image vertically/horizontally when needed */
+.feature-image.centered {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.feature-image.centered img {
+  margin: 0 auto;
+}
+
 .feature-card:hover .feature-image img {
   transform: scale(1.05);
+}
+
+/* Disable hover scale for full-width images */
+.feature-image.full:hover img {
+  transform: scale(1) !important;
+}
+
+/* Also disable for any fullWidth feature card images */
+.feature-card .feature-image.full img {
+  transition: none !important;
+}
+.feature-card .feature-image.full:hover img {
+  transform: none !important;
+}
+
+/* Disable hover scale when feature-card hovers over full-width images */
+.feature-card:hover .feature-image.full img {
+  transform: scale(1) !important;
+}
+.feature-card:hover .feature-image.full img,
+.feature-card:hover .feature-image.full:hover img {
+  transform: scale(1) !important;
 }
 
 .feature-icon {
@@ -176,6 +256,129 @@
   line-height: 1.6;
   font-size: 0.9rem;
   margin: 0;
+}
+
+/* Compact variant for smaller product cards (e.g., Angio-Clean) */
+.feature-card.compact {
+  padding: 1.25rem;
+}
+.feature-card.compact h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.6rem;
+}
+.feature-card.compact p {
+  font-size: 0.85rem;
+}
+.feature-card.compact .feature-image {
+  height: 200px;
+  margin: 1rem 0;
+}
+.feature-card.compact .feature-image.contain {
+  max-height: 220px;
+}
+
+/* Neurocath Plus specific feature layouts */
+.neuro-top-card {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  position: relative;
+}
+.neuro-top-card img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center;
+}
+.neuro-top-caption {
+  padding: 1rem 1.25rem 1.5rem;
+  text-align: center;
+}
+.neuro-top-caption h3 {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.neuro-features-row {
+  display: flex;
+  gap: 1.25rem;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+.neuro-small-card {
+  max-width: 420px;
+  width: calc(50% - 0.75rem);
+  box-sizing: border-box;
+}
+
+/* horizontal image inside a small feature card */
+.feature-image.horizontal img {
+  width: 100%;
+  height: 260px; /* taller vertical orientation */
+  object-fit: contain; /* show full image without heavy cropping */
+  object-position: center;
+  display: block;
+  margin: 0 auto 0.5rem;
+}
+
+/* ensure the horizontal image is centered within the card */
+.feature-image.horizontal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .neuro-top-card img {
+    height: 200px;
+  }
+  .neuro-small-card {
+    width: 100%;
+  }
+}
+
+/* Small variant for feature images (used for Perfect Aspiration) */
+.feature-image.small {
+  height: 160px;
+}
+
+.feature-image.small img {
+  height: 135px; /* further reduce to avoid overflow */
+  object-fit: contain;
+  width: auto;
+  margin: 0 auto 0.5rem;
+}
+
+.feature-image.medium img {
+  height: 200px;
+  object-fit: contain;
+  width: auto;
+  margin: 0 auto 0.5rem;
+}
+
+/* Smaller cards for NeuroSheath 2x2 grid */
+.neurosheath-small-card {
+  padding: 0.5rem;
+  font-size: 0.5rem;
+}
+
+.neurosheath-small-card h3 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.neurosheath-small-card .feature-image {
+  height: 150px;
+  margin: 0.2rem 0;
+}
+
+.neurosheath-small-card .feature-image.small img {
+  height: 245px;
 }
 
 .contact-section {
@@ -460,19 +663,19 @@
   margin-top: 3rem;
 }
 
-.product-card {
-  background: white;
-  padding: 2rem;
-  border-radius: 15px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  text-align: center;
-  display: flex;
-  flex-direction: column;
+.product-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 3rem; /* increased spacing between product cards */
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 1rem 0 1rem; /* add top padding so full-width bar has space */
+
   justify-content: space-between;
   height: 100%;
   min-height: 550px;
-}
 
+}
 .product-card .product-image {
   width: 100%;
   height: 280px;
@@ -497,6 +700,26 @@
   color: #2b4c7e;
   font-size: clamp(1.2rem, 3vw, 1.5rem);
   margin-bottom: 0.5rem;
+}
+
+/* Decorative background behind product headings: size to text width */
+.product-card h3 {
+  position: relative;
+  display: inline-block; /* shrink to text width */
+  padding: 0.08rem 0.35rem 0.28rem; /* add bottom padding so descenders are visible */
+  z-index: 2;
+  line-height: 1.05;
+}
+.product-card h3::after {
+  content: "";
+  position: absolute;
+  /* keep background only behind the heading text (no full-bleed) */
+  left: 0;
+  right: 0;
+  bottom: -6px; /* move bar slightly lower to avoid overlapping descenders */
+  height: 8px; /* slightly shorter bar so it doesn't cover glyphs */
+  background: white;
+  z-index: 0; /* behind text */
 }
 
 .product-card .product-subtitle {
@@ -564,6 +787,14 @@
   .product-card {
     min-height: 450px;
     padding: 1.5rem;
+    overflow: hidden; /* prevent hover scale overlap */
+  }
+
+  /* Inner wrapper to receive hover scale so outer card size stays fixed */
+  .product-card-inner {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
   }
 
   .product-card .product-image {
@@ -774,6 +1005,32 @@
   padding: 20px;
 }
 
+/* Support banner: display horizontally and fill the banner like other product banners */
+.support-cover img {
+  object-fit: cover;
+  padding: 0; /* remove inner padding so image fills width */
+}
+
+/* Neurocath Plus: slightly smaller banner height so it appears less dominant */
+.features-cover.neurocath-cover {
+  height: 280px;
+}
+.features-cover.neurocath-cover img {
+  /* Fill the banner vertically (grow enlemesine) — use cover so image scales to height
+     and crops horizontally if needed. Remove padding to avoid extra spacing. */
+  object-fit: cover;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  object-position: center;
+}
+
+@media (max-width: 768px) {
+  .features-cover.neurocath-cover {
+    height: 200px;
+  }
+}
+
 .features-cover .cover-title {
   position: absolute;
   bottom: 0;
@@ -792,6 +1049,34 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
   padding: 2rem 0;
+}
+
+/* 2-column layout for compact cards (Angio Clean) */
+.features-grid.angio-clean-features {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* Enlarge images inside Angio Clean compact cards */
+.features-grid.angio-clean-features .feature-card.compact .feature-image {
+  height: 320px;
+}
+.features-grid.angio-clean-features .feature-card.compact .feature-image.contain {
+  max-height: 320px;
+}
+/* Increase small image rendering within Angio Clean only */
+.features-grid.angio-clean-features .feature-image.small img {
+  height: 260px;
+}
+
+/* Centered modifier for single/limited feature cards (e.g., Microcatheter) */
+.features-grid.centered {
+  grid-template-columns: 1fr;
+  justify-items: center; /* center the card horizontally */
+}
+
+.features-grid.centered .feature-card {
+  max-width: 780px;
+  width: 100%;
 }
 
 @media (max-width: 768px) {
@@ -828,43 +1113,86 @@
 .products-nav {
   display: flex;
   justify-content: center;
-  gap: 1rem;
-  padding: 2rem;
+  flex-wrap: wrap;
+  gap: 1.2rem 1.2rem;
+  padding: 1rem 1rem;
   background: white;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  width: 100%;
 }
 
 .product-nav-button {
-  padding: 1rem 2rem;
-  font-size: 1.1rem;
-  border: none;
-  background: transparent;
-  color: #666;
+  padding: 0.9rem 3.2rem;
+  font-size: 1.25rem;
+  border: 3px solid #e8e8ef;
+  background: #f7f8fc;
+  color: #444;
   cursor: pointer;
-  transition: all 0.3s ease;
-  border-bottom: 2px solid transparent;
+  transition: all 0.25s ease;
+  line-height: 1.3;
+  flex: 0 0 auto;
+  border-radius: 9999px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
 }
 
 .product-nav-button:hover {
   color: #e63946;
+  background: #ffffff;
+  border-color: #e63946;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
 }
 
 .product-nav-button.active {
-  color: #e63946;
-  border-bottom-color: #e63946;
+  color: #fff;
+  background: #e63946;
+  border-color: #e63946;
+  box-shadow: 0 3px 10px rgba(230,57,70,0.25);
+}
+
+@media (max-width: 1024px) {
+  .product-nav-button {
+    padding: 0.8rem 2.4rem;
+    font-size: 1.15rem;
+    border-width: 2.5px;
+  }
+}
+
+@media (max-width: 900px) {
+  .products-nav {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 0.9rem 1rem;
+    gap: 0.8rem;
+  }
+
+  .product-nav-button {
+    padding: 0.75rem 1.8rem;
+    font-size: 1.05rem;
+    border-width: 2px;
+  }
 }
 
 @media (max-width: 768px) {
   .products-nav {
-    flex-direction: column;
-    padding: 1rem;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    padding: 1rem 0.8rem;
   }
-
   .product-nav-button {
-    width: 100%;
-    text-align: center;
-    padding: 0.8rem;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    border-width: 2px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-nav-button {
+    padding: 0.65rem 1.2rem;
+    font-size: 0.95rem;
+    border-width: 2px;
   }
 }
 
@@ -2547,6 +2875,14 @@ body {
   }
 }
 
+/* Keep feature card buttons compact on mobile */
+@media (max-width: 768px) {
+  .feature-actions .download-button {
+    width: auto;
+    justify-content: center;
+  }
+}
+
 .pagination-controls {
   display: flex;
   justify-content: center;
@@ -2709,9 +3045,9 @@ body {
 .product-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 2rem;
+  gap: 2.5rem;
   max-width: 1400px;
-  margin: 0 auto;
+  margin: 0 auto 3rem;
   padding: 0 1rem;
 }
 
@@ -2719,6 +3055,7 @@ body {
   background: white;
   padding: 2rem;
   border-radius: 15px;
+  border: 1px solid #e9edf3; /* subtle outline for clear separation */
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   text-align: center;
   display: flex;
@@ -2726,6 +3063,17 @@ body {
   justify-content: space-between;
   height: 100%;
   min-height: 550px;
+  overflow: hidden;
+}
+
+/* Keep card content aligned so Learn More buttons sit on one baseline */
+.product-card-inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  overflow: hidden;
+  border-radius: 12px;
 }
 
 .product-card .product-image {
@@ -2766,6 +3114,11 @@ body {
   line-height: 1.6;
   margin-bottom: 1.5rem;
   font-size: clamp(0.9rem, 2.5vw, 1rem);
+}
+
+/* Let the body copy grow to fill available space so buttons align */
+.product-card-inner p:not(.product-subtitle) {
+  flex: 1;
 }
 
 .learn-more-btn {
@@ -3225,18 +3578,18 @@ body {
 
 .coil-type-button {
   flex: 1;
-  padding: 12px 24px;
+  padding: 14px 28px;
   background: white;
-  border: 1px solid #004976;
+  border: 2px solid #004976;
   color: #004976;
-  font-weight: 500;
-  font-size: 14px;
-  border-radius: 6px;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 10px;
   cursor: pointer;
   transition: all 0.2s ease;
-  min-width: 120px;
+  min-width: 160px;
   text-align: center;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
 }
 
 .coil-type-button:hover {

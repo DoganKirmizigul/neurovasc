@@ -4,7 +4,15 @@ import { motion, useMotionValue, useTransform, animate } from "framer-motion";
 import heroBackground from "../assets/images/hero-bg.jpg";
 import perdenserImage from "../assets/images/perdenser2.jpg";
 import proenderImage from "../assets/images/proender.jpg";
-import freepassImage from "../assets/images/freepass.jpg";
+import angioCleanImage from "../assets/images/angio_clean/angio_clean1.jpg";
+import hydraImage from "../assets/images/hydra/hydra1.jpg";
+import neuroSoftImage from "../assets/images/neuro_soft/neuro_soft1.jpg";
+import neuroCathSupportImage from "../assets/images/neuro_cath_support/neuro_cath_support1.jpg";
+import neuroCathPlusImage from "../assets/images/neurocath_plus/neurocath_plus1.jpg";
+import perfillerImage from "../assets/images/perfiller/perfiller41.png";
+import placeholderImage from "../assets/images/perdenser.jpg";
+import neurosheathCardImage from "../assets/images/neurosheath/neurosheath1.jpg";
+import microcathetersCardImage from "../assets/images/microcatheters/mic1.jpg";
 
 function Home() {
   const [activeCard, setActiveCard] = useState(null);
@@ -50,6 +58,82 @@ function Home() {
       description: "Neurovascular Solutions",
       details: "Advanced neurovascular treatment systems",
       icon: "🧠",
+    },
+  ];
+
+  // Order matches Products page navbar: perfiller, neurocath-plus, neuro-cath-support, microcatheter, neurosheath, neuro-soft, hydra, angio-clean
+  const additionalProducts = [
+    {
+      id: 5,
+      title: "Perfiller®",
+      subtitle: "Expansible Embolic Coil System",
+      description:
+        "Expansible embolic coil system offering controlled expansion and improved packing density for aneurysm treatment.",
+      img: perfillerImage,
+      slug: "perfiller",
+    },
+    {
+      id: 10,
+      title: "NeuroCath Plus",
+      subtitle: "Aspiration Catheter, Distal 30 cm Super Flexible Hybrit Catheter Design (BRAID + COIL)",
+      description:
+        "NeuroCath Plus exceptional trackability, and efficient aspiration with enhanced lumen and shaft design.",
+      img: neuroCathPlusImage,
+      slug: "neurocath-plus",
+    },
+    {
+      id: 9,
+      title: "NeuroCath Support",
+      subtitle: "Distal Access Catheter",
+      description:
+        "NeuroCath Support Distal Access Catheter is designed for rapid access and enhanced support.",
+      img: neuroCathSupportImage,
+      slug: "neuro-cath-support",
+    },
+    {
+      id: 11,
+      title: "Microcatheters",
+      subtitle: "NeuroCath Platform",
+      description:
+        "NeuroCath Microcatheters are designed to delivery of interventional devices provides enhanced access to the treatment site, improved stent trackability, and greater stent/flow diverter deployment accuracy.",
+      img: microcathetersCardImage,
+      slug: "microcatheter",
+    },
+    {
+      id: 12,
+      title: "NeuroSheath",
+      subtitle: "Introducer Sheath System",
+      description:
+        "NeuroSheath guiding catheter dilator kit with smooth transitions, reliable radiopacity, and an easy valve adapter for fast, confident access.",
+      img: neurosheathCardImage,
+      slug: "neurosheath",
+    },
+    {
+      id: 8,
+      title: "NeuroSoft G.W",
+      subtitle: "Soft Neurovascular G.W",
+      description:
+        "Exceptional trackability without compromising the support you need.",
+      img: neuroSoftImage,
+      slug: "neuro-soft",
+    },
+    {
+      id: 6,
+      title: "Hydra G.W",
+      subtitle: "Hydrophilic G.W Family",
+      description:
+        "HYDRA offers excellent trackability and lubricity for smooth navigation through tortuous anatomy. Optimized for both diagnostic and interventional access.",
+      img: hydraImage,
+      slug: "hydra",
+    },
+    {
+      id: 4,
+      title: "Angio - Clean",
+      subtitle: "Angiographic - Diagnostic Catheter",
+      description:
+        "Wide selection flush, cerebral, visceral and coronary shapes to meet individual needs.",
+      img: angioCleanImage,
+      slug: "angio-clean",
     },
   ];
 
@@ -147,11 +231,12 @@ function Home() {
       <section className="product-family-section">
         <h2>Our Product Family</h2>
         <div className="product-cards">
-          <motion.div
-            className="product-card"
-            whileHover={{ scale: 1.05 }}
-            transition={{ type: "spring", stiffness: 300 }}
-          >
+          <div className="product-card">
+            <motion.div
+              className="product-card-inner"
+              whileHover={{ scale: 1.03 }}
+              transition={{ type: "spring", stiffness: 300 }}
+            >
             <img
               src={proenderImage}
               alt="Proender Device"
@@ -167,13 +252,15 @@ function Home() {
             <Link to="/products?product=proender" className="learn-more-btn">
               Learn More
             </Link>
-          </motion.div>
+            </motion.div>
+          </div>
 
-          <motion.div
-            className="product-card"
-            whileHover={{ scale: 1.05 }}
-            transition={{ type: "spring", stiffness: 300 }}
-          >
+          <div className="product-card">
+            <motion.div
+              className="product-card-inner"
+              whileHover={{ scale: 1.03 }}
+              transition={{ type: "spring", stiffness: 300 }}
+            >
             <img
               src={perdenserImage}
               alt="Perdenser Device"
@@ -189,29 +276,28 @@ function Home() {
             <Link to="/products?product=perrdenser" className="learn-more-btn">
               Learn More
             </Link>
-          </motion.div>
+            </motion.div>
+          </div>
 
-          <motion.div
-            className="product-card"
-            whileHover={{ scale: 1.05 }}
-            transition={{ type: "spring", stiffness: 300 }}
-          >
-            <img
-              src={freepassImage}
-              alt="Freepass Device"
-              className="product-image"
-            />
-            <h3>Freepass®</h3>
-            <p className="product-subtitle">Microcatheter</p>
-            <p>
-              Freepass is designed to delivery of interventional devices
-              provides enhanced access to the treatment site, improved stent
-              trackability, and greater stent deployment accuracy.
-            </p>
-            <Link to="/products?product=freepass" className="learn-more-btn">
-              Learn More
-            </Link>
-          </motion.div>
+          {additionalProducts.map((p) => (
+            <div key={p.id} className="product-card">
+              <motion.div
+                className="product-card-inner"
+                whileHover={{ scale: 1.03 }}
+                transition={{ type: "spring", stiffness: 300 }}
+              >
+                <img src={p.img || placeholderImage} alt={p.title} className="product-image" />
+                <h3>{p.title}</h3>
+                <p className="product-subtitle">{p.subtitle}</p>
+                <p>
+                  {p.description || `Learn about ${p.title} and its available configurations.`}
+                </p>
+                <Link to={`/products?product=${p.slug}`} className="learn-more-btn">
+                  Learn More
+                </Link>
+              </motion.div>
+            </div>
+          ))}
         </div>
       </section>
 
